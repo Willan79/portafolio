@@ -1,0 +1,174 @@
+:root {
+    --bg-dark: #0f172a;
+    --bg-card: #1e293b;
+    --accent: #078D6B;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+}
+
+body {
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.navbar {
+    background: var(--bg-dark);
+}
+
+.navbar.scrolled {
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    color: var(--accent) !important;
+}
+
+.nav-link {
+    color: var(--text-secondary) !important;
+}
+
+.nav-link:hover {
+    color: var(--text-primary) !important;
+}
+
+#hero {
+    background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(7, 141, 107, 0.15), transparent),
+                radial-gradient(ellipse 60% 40% at 80% 60%, rgba(7, 141, 107, 0.08), transparent),
+                var(--bg-dark);
+}
+
+#hero .badge {
+    background: rgba(7, 141, 107, 0.15);
+    color: var(--accent);
+    border: 1px solid rgba(7, 141, 107, 0.3);
+}
+
+#hero .badge:first-child {
+    background: var(--accent);
+    color: white;
+}
+
+#hero h1 {
+    color: var(--accent);
+}
+
+#hero .lead,
+#hero .mb-4:not([class*="btn"]) {
+    color: var(--text-secondary);
+}
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid #334155;
+}
+
+.card h4 {
+    color: var(--accent);
+}
+
+.card p {
+    color: var(--text-secondary);
+}
+
+.card li {
+    color: var(--text-secondary);
+}
+
+.hover-card {
+    transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+    border-color: var(--accent) !important;
+    transform: translateY(-5px);
+}
+
+.badge {
+    background: #334155;
+    color: var(--text-primary);
+}
+
+.badge:hover {
+    background: var(--accent);
+}
+
+#projects .card p,
+#contact .card span:not(.btn) {
+    color: var(--text-secondary);
+}
+
+a:not(.btn):not(.nav-link):not(.navbar-brand) {
+    color: var(--accent);
+}
+
+a:not(.btn):not(.nav-link):not(.navbar-brand):hover {
+    color: #059669;
+}
+
+footer {
+    background: #12513d;
+}
+
+footer p {
+    color: #64748b;
+}
+
+.btn-success {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.btn-success:hover {
+    background: #059669;
+    border-color: #059669;
+}
+
+.btn-secondary {
+    background: #334155;
+    border-color: #334155;
+}
+
+.btn-secondary:hover {
+    background: #475569;
+    border-color: #475569;
+}
+
+.btn-outline-light {
+    border-color: #334155;
+    color: var(--text-primary);
+}
+
+.btn-outline-light:hover {
+    background: #334155;
+    border-color: #334155;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+#hero .badge:first-child {
+    animation: pulse 2s infinite;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#hero .badge, #hero h1, #hero .lead, #hero .mb-4, #hero .d-flex {
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+#hero h1 { animation-delay: 0.1s; }
+#hero .lead { animation-delay: 0.2s; }
+#hero .mb-4 { animation-delay: 0.3s; }
+#hero .d-flex:first-of-type { animation-delay: 0.4s; }
+#hero .d-flex:last-of-type { animation-delay: 0.5s; }
+
+@media (max-width: 768px) {
+    #hero h1 { font-size: 2.5rem; }
+}
